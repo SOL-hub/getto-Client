@@ -6,10 +6,16 @@
     "build": "node -r ts-node/register ./node_modules/webpack/bin/webpack.js --config webpack.config.ts"
   },
   "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@types/babel__core": "^7",
+    "@types/babel__preset-env": "^7",
     "@types/node": "^24.0.3",
     "@types/react": "18",
     "@types/react-dom": "18",
     "@types/react-router-dom": "^5.3.3",
+    "babel-loader": "^10.0.0",
+    "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.6.3",
     "ts-loader": "^9.5.2",
     "ts-node": "^10.9.2",
@@ -21,6 +27,8 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
+    "@sentry/react": "^9.35.0",
+    "dotenv-webpack": "^8.1.1",
     "react": "18",
     "react-dom": "18",
     "react-router-dom": "^7.6.2"
