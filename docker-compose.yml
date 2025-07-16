@@ -5,7 +5,6 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: boardgetto_final_container
     ports:
       - "8080:80"
     environment:
