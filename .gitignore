@@ -17,3 +17,7 @@ build/
 # 기타 설정
 .DS_Store
 .vscode/
+
+#Docker
+Dockerfile
+.dockerignore
