@@ -1,3 +1,7 @@
+import Button from "@/components/common/Button";
+import Chip from "@/components/common/Chip";
+import HeaderNavigation from "@/components/common/HeaderNavigation";
+
 const gameCategorySearch = () => {
   const gameCateGoryList = [
     {
@@ -90,61 +94,61 @@ const gameCategorySearch = () => {
   return (
     <>
       <div>
-        <HeaderNavigation title="카테고리 검색" closeButton />
+        <HeaderNavigation title="카테고리 검색" isClose />
 
         {/* 1 */}
-        <FlexBox>
-          <h1>좋아하는 게임</h1>
-          <span>설명보기</span>
-        </FlexBox>
+        {/* <FlexBox> */}
+        <h1>좋아하는 게임</h1>
+        <span>설명보기</span>
+        {/* </FlexBox> */}
 
         {gameCateGoryList.map((category) => (
           <div key={category.id}>
-            <Chip>{category.name}</Chip>
+            <Chip onClick={() => {}}>{category.name}</Chip>
           </div>
         ))}
 
         {/* 2 */}
         <h1>게임의 난이도는 어떤가요?</h1>
-        {gameLevelList.map((level) => (
+        {/* {gameLevelList.map((level) => (
           <CheckBox key={level.id}>{level.name}</CheckBox>
-        ))}
+        ))} */}
 
         {/* 3 */}
-        <FlexBox>
+        {/* <FlexBox>
           <h1>필요인원</h1>
           <span> 최소 3명이 플레이 할 수 있는 게임을 찾을거예요.</span>
         </FlexBox>
         <DropDown
           label="기본 2명"
           options={["1인", "2인", "3인", "4인", "5인 이상"]}
-        />
+        /> */}
 
         {/* 4 */}
         <h1>게임 플레이 시간은 어떤가요?</h1>
-        {playTime.map((time) => (
+        {/* {playTime.map((time) => (
           <CheckBox key={time.id}>{time.name}</CheckBox>
-        ))}
+        ))} */}
 
         {/* 5 */}
         <h1>가격</h1>
-        <RangeSlider
+        {/* <RangeSlider
           min={0}
           max={100000}
           step={1000}
           defaultValue={[10000, 50000]}
           label="가격 범위"
-        />
+        /> */}
       </div>
 
-      <div sticky>
-        <Button size="lg" onClick={() => {}}>
-          초기화
-        </Button>
-        <Button size="lg" status="primary" onClick={() => {}}>
-          검색하기
-        </Button>
-      </div>
+      {/* <div isSticky> */}
+      <Button size="lg" onClick={() => {}}>
+        초기화
+      </Button>
+      <Button size="lg" status="primary" onClick={() => {}}>
+        검색하기
+      </Button>
+      {/* </div> */}
     </>
   );
 };

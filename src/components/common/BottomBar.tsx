@@ -1,4 +1,4 @@
-import FlexBox from "@/styles/common/atoms/FlexBox.style";
+// import FlexBox from "@/styles/common/atoms/FlexBox.style";
 
 const BottomBar = () => {
   // const menuContentList = [
@@ -11,18 +11,18 @@ const BottomBar = () => {
   return (
     <>
       {/* <div style={{ borderTopRightRadius: "24px", borderLeftRadius: "24px" }}> */}
-      <FlexBox direction="column" gap={10}>
-        {/* <SearchIcon /> */}
-        <span>검색하기</span>
-      </FlexBox>
-      <FlexBox direction="column" gap={10}>
-        {/* <PlusIcon /> */}
-        <span>게임판매</span>
-      </FlexBox>
-      <FlexBox direction="column" gap={10}>
-        {/* <MyHomeIcon /> */}
-        <span>마이홈</span>
-      </FlexBox>
+      {/* <FlexBox direction="column" gap={10}> */}
+      {/* <SearchIcon /> */}
+      <span>검색하기</span>
+      {/* </FlexBox> */}
+      {/* <FlexBox direction="column" gap={10}> */}
+      {/* <PlusIcon /> */}
+      <span>게임판매</span>
+      {/* </FlexBox> */}
+      {/* <FlexBox direction="column" gap={10}> */}
+      {/* <MyHomeIcon /> */}
+      <span>마이홈</span>
+      {/* </FlexBox> */}
       {/* </div> */}
     </>
   );

@@ -1,5 +1,4 @@
 import HeaderNavigation from "@/components/common/HeaderNavigation";
-import Tabs from "@/components/common/Tabs";
 
 const MySalesGames = () => {
   const handleTabChange = () => {};
@@ -14,18 +13,18 @@ const MySalesGames = () => {
     <>
       <HeaderNavigation title="게임활동 관리" isClose />
 
-      <Tabs value={tabValue} onChange={handleTabChange}>
+      {/* <Tabs value={tabValue} onChange={handleTabChange}>
         <Tab label="판매중" value="onSale" />
         <Tab label="판매 완료" value="soldOut" />
-      </Tabs>
+      </Tabs> */}
 
-      <TabPanel value={tabValue} index="onSale">
+      {/* <TabPanel value={tabValue} index="onSale">
         판매중인 상품 리스트 컴포넌트
       </TabPanel>
 
       <TabPanel value={tabValue} index="soldOut">
         판매 완료된 상품 리스트 컴포넌트
-      </TabPanel>
+      </TabPanel> */}
     </>
   );
 };

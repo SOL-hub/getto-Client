@@ -1,6 +1,6 @@
 import Badge from "@/components/common/Badge";
 import Tag from "@/components/common/Tag";
-import FlexBox from "@/styles/common/atoms/FlexBox.style";
+// import FlexBox from "@/styles/common/atoms/FlexBox.style";
 
 const Card = () => {
   const dataList = [

@@ -5,7 +5,7 @@ import Profile from "@/components/common/molecules/Profile";
 import SectionLine from "@/components/common/SectionLine";
 import Textarea from "@/components/common/Textarea";
 import TextField from "@/components/common/TextField";
-import FlexBox from "@/styles/common/atoms/FlexBox.style";
+// import FlexBox from "@/styles/common/atoms/FlexBox.style";
 
 const SignUp: React.FC = () => {
   const gameCategoryList = [
@@ -37,22 +37,29 @@ const SignUp: React.FC = () => {
           HelpTextContent="프로필은 다음에 입력할래요."
         />
 
-        <FlexBox>
-          <Profile />
-          <TextField placeholder="프로필명 입력" isFitContent />
-        </FlexBox>
+        {/* <FlexBox> */}
+        <Profile />
+        <TextField placeholder="프로필명 입력" isFitContent />
+        {/* </FlexBox> */}
 
         <SectionLine />
 
         <h2>나의 활동</h2>
 
-        <Button textColor="primary" bold="700" size="md" bgColor="sub" isIcon>
-          <MapPin />
+        <Button
+          textColor="primary"
+          bold="700"
+          size="md"
+          bgColor="sub"
+          isIcon
+          onClick={() => {}}
+        >
+          {/* <MapPin /> */}
           활동 주소 입력하기
         </Button>
 
         <h2>프로필 소개</h2>
-        <Textarea height="500" placeholder="프로필명 입력" />
+        <Textarea placeholder="프로필명 입력" />
 
         <h2>좋아하는 게임</h2>
         {gameCategoryList.map((gameCategory) => (
@@ -61,7 +68,9 @@ const SignUp: React.FC = () => {
           </div>
         ))}
       </div>
-      <Button isSticky> 저장하기</Button>
+      <Button isSticky onClick={() => {}}>
+        저장하기
+      </Button>
     </div>
   );
 };

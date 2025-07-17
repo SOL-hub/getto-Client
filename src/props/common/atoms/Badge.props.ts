@@ -1,4 +1,4 @@
-export default interface TextareaProps {
+export default interface BadgeProps {
   label: string;
-  staus: string;
+  staus?: string;
 }

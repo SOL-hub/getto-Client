@@ -1,9 +1,13 @@
+import Button from "@/components/common/Button";
+import HeaderNavigation from "@/components/common/HeaderNavigation";
+import Textarea from "@/components/common/Textarea";
+import TextField from "@/components/common/TextField";
 import React from "react";
 
 const CustomerService: React.FC = () => {
   return (
     <>
-      <HeaderNavigation />
+      <HeaderNavigation title={""} />
       <h1>무엇을 도와드릴까요?</h1>
 
       <TextField

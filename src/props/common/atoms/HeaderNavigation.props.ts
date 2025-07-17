@@ -1,10 +1,9 @@
-export default interface HeaderNavigationProps {
-  title: string;
-  isSkip?: Boolean;
-  isClose?: Boolean;
-}
+import { HelpTextProps } from "@/props/common";
 
-interface InnerHelpText {
-  isHelpText: Boolean;
-  HelpTextContent: string;
+export default interface HeaderNavigationProps extends Partial<HelpTextProps> {
+  title: string;
+  isSkip?: boolean;
+  isGoBack?: boolean;
+  isClose?: boolean;
+  isSearch?: boolean;
 }

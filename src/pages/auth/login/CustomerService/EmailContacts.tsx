@@ -1,3 +1,4 @@
+import Button from "@/components/common/Button";
 import HeaderNavigation from "@/components/common/HeaderNavigation";
 import Textarea from "@/components/common/Textarea";
 import TextField from "@/components/common/TextField";
@@ -6,10 +7,10 @@ import React from "react";
 const EmailContacts: React.FC = () => {
   return (
     <>
-      <HeaderNavigation />
+      <HeaderNavigation title="이메일 문의하기" />
       <h1>이메일 문의하기</h1>
 
-      <DropDown
+      {/* <DropDown
         label="문의 유형"
         options={[
           "회원정보 문의",
@@ -18,7 +19,7 @@ const EmailContacts: React.FC = () => {
           "서비스 개선 제안",
           "기타",
         ]}
-      />
+      /> */}
 
       <TextField label="이름" placeholder="이름" />
 

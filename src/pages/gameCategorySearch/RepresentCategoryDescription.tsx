@@ -1,3 +1,5 @@
+import HeaderNavigation from "@/components/common/HeaderNavigation";
+
 const gameCategorySearch = () => {
   const gameCateGoryList = [
     {
@@ -41,15 +43,15 @@ const gameCategorySearch = () => {
   ];
   return (
     <div>
-      <HeaderNavigation title="대표 카테고리 설명" isGoBack />
+      <HeaderNavigation title="대표 카테고리 설명" />
 
       {gameCateGoryList.map((category) => (
         <div key={category.id}>
-          <FlexBox>
+          {/* <FlexBox>
             <h2>{category.name}</h2>
             <ToggleOpenIcon />
             <ToggleCloseIcon />
-          </FlexBox>
+          </FlexBox> */}
           <p>{category.description}</p>
         </div>
       ))}

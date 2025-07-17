@@ -1,3 +1,6 @@
+import Button from "@/components/common/Button";
+import HeaderNavigation from "@/components/common/HeaderNavigation";
+
 const SearchFilter = () => {
   const productStatusList = [
     { id: 1, name: "새제품" },
@@ -21,21 +24,21 @@ const SearchFilter = () => {
 
   return (
     <div>
-      <HeaderNavigation title="검색 필터" closeButton />
+      <HeaderNavigation title="검색 필터" isClose />
 
       {/* 1 */}
       <h1>제품 상태</h1>
-      {productStatusList.map((status) => (
-        <Checkbox key={status.id} label={status.name} />
-      ))}
+      {/* {productStatusList.map((status) => (
+        // <Checkbox key={status.id} label={status.name} />
+      ))} */}
 
       {/* 2 */}
       <h1>판매자 정책</h1>
       {sellerPolicy.map((policy, index) => (
         <div key={index}>
-          <Checkbox label="거래 협의 가능" checked={policy.negotiable} />
+          {/* <Checkbox label="거래 협의 가능" checked={policy.negotiable} />
           <Checkbox label="직거래 가능" checked={policy.directDeal} />
-          <Checkbox label="택배 가능" checked={policy.delivery} />
+          <Checkbox label="택배 가능" checked={policy.delivery} /> */}
         </div>
       ))}
 
@@ -44,7 +47,7 @@ const SearchFilter = () => {
       {/* 3 */}
       <h1>가격</h1>
 
-      <div sticky>
+      <div>
         <Button size="lg" onClick={() => {}}>
           초기화
         </Button>

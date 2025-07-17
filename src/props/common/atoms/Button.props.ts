@@ -1,4 +1,6 @@
-export default interface ButtonProps {
+import { HelpTextProps } from "@/props/common";
+
+export default interface ButtonProps extends Partial<HelpTextProps> {
   status?: string;
   bold?: "400" | "500" | "700";
   size?: "sm" | "md" | "lg";
@@ -6,6 +8,8 @@ export default interface ButtonProps {
   bgColor?: string;
   isIcon?: boolean;
   isSticky?: boolean;
+  isHelpText?: boolean;
+  isHelpTextContent?: string;
   onClick: () => void;
   children: React.ReactNode;
 }

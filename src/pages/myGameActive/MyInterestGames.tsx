@@ -21,6 +21,7 @@ const MyInterestGames = () => {
         isSticky
         isHelpText
         isHelpTextContent="본인인증을 하면 카카오톡 알림을 받을 수 있어요!"
+        onClick={() => {}}
       >
         본인인증 하러가기
       </Button>

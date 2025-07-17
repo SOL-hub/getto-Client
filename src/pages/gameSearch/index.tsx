@@ -1,3 +1,6 @@
+import Button from "@/components/common/Button";
+import HeaderNavigation from "@/components/common/HeaderNavigation";
+
 const GameSearch = () => {
   const searchResults = [
     { id: 1, name: "테라포밍 마스" },
@@ -40,25 +43,20 @@ const GameSearch = () => {
   ];
   return (
     <div>
-      <HeaderNavigation
-        title="보드게임 검색하기"
-        closeButton
-        SearchIcon
-        goBack
-      />
+      <HeaderNavigation title="보드게임 검색하기" isClose isSearch isGoBack />
       {/* 1 */}
       <h1>최근 검색어</h1>
       {searchResults.map((result, index) => (
-        <FlexBox key={result.id}>
-          <span>{result.name}</span>
-          <CloseButtonIcon size="sm" onClick={() => {}} />
-        </FlexBox>
+        // <FlexBox key={result.id}>
+        <span>{result.name}</span>
+        // <CloseButtonIcon size="sm" onClick={() => {}} />
+        // </FlexBox>
       ))}
       {/* 2 */}
       <h1>추천 검색어</h1>
-      {recommendedSearchItems.map((item, index) => (
+      {/* {recommendedSearchItems.map((item, index) => (
         <span>{item}</span>
-      ))}
+      ))} */}
       {/* 3 */}
       <h1>상세하게 원하는 게임을 찾고 싶다면?</h1>
       <Button size="lg" status="primary" onClick={() => {}}>

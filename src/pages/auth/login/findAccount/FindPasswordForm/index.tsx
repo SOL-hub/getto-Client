@@ -1,3 +1,5 @@
+import Button from "@/components/common/Button";
+import TextField from "@/components/common/TextField";
 import React from "react";
 
 const FindPasswordForm: React.FC = () => {
@@ -5,7 +7,7 @@ const FindPasswordForm: React.FC = () => {
     <>
       <TextField
         label="비밀번호를 찾으려는 아이디"
-        placehodler="아이디를 입력해주세요."
+        placeholder="아이디를 입력해주세요."
       />
 
       <Button status="primary" size="lg" onClick={() => {}}>
