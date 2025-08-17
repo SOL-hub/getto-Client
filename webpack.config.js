@@ -13,6 +13,7 @@ module.exports = (env, argv) => {
     output: {
       filename: "bundle.js",
       path: path.resolve(__dirname, "dist"),
+      publicPath: "/",
       clean: true,
     },
     resolve: {
@@ -25,6 +26,7 @@ module.exports = (env, argv) => {
       static: {
         directory: path.join(__dirname, "public"),
       },
+      historyApiFallback: true,
       port: 3000,
       open: true,
       hot: true,
@@ -33,8 +35,31 @@ module.exports = (env, argv) => {
       rules: [
         {
           test: /\.tsx?$/,
-          use: "ts-loader",
           exclude: /node_modules/,
+          use: {
+            loader: "babel-loader",
+            options: {
+              cacheDirectory: true,
+              presets: [
+                ["@babel/preset-env", { modules: false }],
+                [
+                  "@babel/preset-react",
+                  { runtime: "automatic", importSource: "@emotion/react" },
+                ],
+                "@babel/preset-typescript",
+              ],
+              plugins: [
+                [
+                  "@emotion/babel-plugin",
+                  {
+                    sourceMap: true,
+                    autoLabel: "always",
+                    labelFormat: "[local]",
+                  },
+                ],
+              ],
+            },
+          },
         },
         {
           test: /\.(png|jpe?g|gif|svg|woff2?|eot|ttf|otf)$/i,

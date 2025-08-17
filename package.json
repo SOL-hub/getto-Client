@@ -8,19 +8,24 @@
     "build": "node -r ts-node/register ./node_modules/webpack/bin/webpack.js --config webpack.config.js"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.0",
-    "@babel/preset-env": "^7.28.0",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@babel/preset-typescript": "^7.27.1",
+    "@emotion/babel-plugin": "^11.13.5",
     "@types/babel__core": "^7",
     "@types/babel__preset-env": "^7",
     "@types/node": "^24.0.3",
-    "@types/react": "^19.1.8",
-    "@types/react-dom": "^19.1.6",
+    "@types/react": "18",
+    "@types/react-dom": "18",
     "@types/react-router-dom": "^5.3.3",
+    "@types/styled-components": "^5.1.34",
     "babel-loader": "^10.0.0",
     "cross-env": "^7.0.3",
     "dotenv": "^17.2.0",
     "file-loader": "^6.2.0",
     "html-webpack-plugin": "^5.6.3",
+    "styled-reset": "^4.5.2",
     "ts-loader": "^9.5.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.3",
@@ -30,11 +35,13 @@
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
-    "@emotion/styled": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
     "@sentry/react": "^9.35.0",
     "dotenv-webpack": "^8.1.1",
+    "emotion-reset": "^3.0.1",
     "react": "18",
     "react-dom": "18",
-    "react-router-dom": "^7.6.2"
+    "react-router-dom": "^7.6.2",
+    "styled-components": "^6.1.19"
   }
 }
