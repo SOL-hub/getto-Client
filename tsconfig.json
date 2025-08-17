@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "types": ["jest", "node"],
     "jsx": "react-jsx",
     "jsxImportSource": "@emotion/react",
     "target": "ESNext",
