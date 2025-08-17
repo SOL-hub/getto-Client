@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: ["develop"] 
+    branches: ["develop"]
   pull_request:
-    branches: ["develop"] 
+    branches: ["develop"]
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -31,7 +31,7 @@ jobs:
 
       - name: Cache Yarn (Berry) artifacts
         uses: actions/cache@v4
-       with:
+        with:
           path: |
             .yarn/cache
             .yarn/unplugged
