@@ -8,10 +8,15 @@ const GlobalStyle = createGlobalStyle`
     margin: 0px;
     padding: 0px;
     box-sizing:border-box;
+
+
   }
 
   body {
     font-size:1rem;
+
+
+    max-width: 414px;
   }
 
   a {
@@ -35,6 +40,7 @@ const GlobalStyle = createGlobalStyle`
   button {
     cursor: pointer;
     border: none;
+    background-color: transparent;
   }
 `;
 

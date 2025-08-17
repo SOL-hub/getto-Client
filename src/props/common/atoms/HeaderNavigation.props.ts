@@ -6,4 +6,5 @@ export default interface HeaderNavigationProps extends Partial<HelpTextProps> {
   isGoBack?: boolean;
   isClose?: boolean;
   isSearch?: boolean;
+  onClick?: () => void;
 }

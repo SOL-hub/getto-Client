@@ -1,30 +1,73 @@
-// import FlexBox from "@/styles/common/atoms/FlexBox.style";
+import { NavLink } from "react-router-dom";
+import styled from "styled-components";
+import { FlexBox } from "./FlexBox";
+
+type NavItem = {
+  to: string;
+  label: string;
+  icon: string;
+};
+
+const NAV_ITEMS: NavItem[] = [
+  { to: "/gameSearch", label: "검색하기", icon: "/svgs/bottomBar/search.svg" },
+  { to: "/gameSale", label: "게임판매", icon: "/svgs/bottomBar/plus.svg" },
+  // { to: "/auth/myPage", label: "마이홈", icon: "/svgs/bottomBar/user.svg" },
+  { to: "/auth/login", label: "마이홈", icon: "/svgs/bottomBar/user.svg" },
+];
+
+const StyledBarContainer = styled(FlexBox)`
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 64px;
+  z-index: 10;
+`;
+
+const Item = styled(NavLink)`
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #c4c4c4;
+
+  &:hover {
+    color: #fb4846;
+  }
+
+  &.active {
+    color: #fb4846;
+  }
+`;
+
+const Icon = styled.span<{ src: string }>`
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask: url(${(p) => p.src}) no-repeat center / contain;
+  -webkit-mask: url(${(p) => p.src}) no-repeat center / contain;
+`;
+
+const Label = styled.span`
+  font-size: 14px;
+  font-weight: 400;
+`;
 
 const BottomBar = () => {
-  // const menuContentList = [
-  //   { id: "markAsSold", label: "판매완료로 바꾸기", icon: SoldOutIcon },
-  //   { id: "markAsReserved", label: "예약중으로 바꾸기", icon: ReservedIcon },
-  //   { id: "markAsPrivate", label: "비공개로 바꾸기", icon: PrivateIcon },
-  //   { id: "edit", label: "수정하기", icon: EditIcon },
-  //   { id: "delete", label: "삭제하기", icon: DeleteIcon },
-  // ];
   return (
-    <>
-      {/* <div style={{ borderTopRightRadius: "24px", borderLeftRadius: "24px" }}> */}
-      {/* <FlexBox direction="column" gap={10}> */}
-      {/* <SearchIcon /> */}
-      <span>검색하기</span>
-      {/* </FlexBox> */}
-      {/* <FlexBox direction="column" gap={10}> */}
-      {/* <PlusIcon /> */}
-      <span>게임판매</span>
-      {/* </FlexBox> */}
-      {/* <FlexBox direction="column" gap={10}> */}
-      {/* <MyHomeIcon /> */}
-      <span>마이홈</span>
-      {/* </FlexBox> */}
-      {/* </div> */}
-    </>
+    <StyledBarContainer justifyContent="space-around">
+      {NAV_ITEMS.map((it) => (
+        <Item
+          key={it.to}
+          to={it.to}
+          className={({ isActive }) => (isActive ? "active" : undefined)}
+        >
+          <Icon src={it.icon} />
+          <Label>{it.label}</Label>
+        </Item>
+      ))}
+    </StyledBarContainer>
   );
 };
 

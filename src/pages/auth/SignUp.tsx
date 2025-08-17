@@ -1,13 +1,20 @@
 import Button from "@/components/common/Button";
 import Chip from "@/components/common/Chip";
+import { FlexBox } from "@/components/common/FlexBox";
 import HeaderNavigation from "@/components/common/HeaderNavigation";
 import Profile from "@/components/common/molecules/Profile";
 import SectionLine from "@/components/common/SectionLine";
 import Textarea from "@/components/common/Textarea";
 import TextField from "@/components/common/TextField";
+import { useNavigate } from "react-router-dom";
 // import FlexBox from "@/styles/common/atoms/FlexBox.style";
 
 const SignUp: React.FC = () => {
+  const navigate = useNavigate();
+  const handleProfileSave = () => {
+    navigate("/auth/mypage");
+  };
+
   const gameCategoryList = [
     { id: 0, title: "공포", isSelect: "false" },
     { id: 1, title: "가족", isSelect: "false" },
@@ -37,10 +44,10 @@ const SignUp: React.FC = () => {
           HelpTextContent="프로필은 다음에 입력할래요."
         />
 
-        {/* <FlexBox> */}
-        <Profile />
-        <TextField placeholder="프로필명 입력" isFitContent />
-        {/* </FlexBox> */}
+        <FlexBox>
+          <Profile />
+          <TextField placeholder="프로필명 입력" isFitContent />
+        </FlexBox>
 
         <SectionLine />
 
@@ -68,9 +75,9 @@ const SignUp: React.FC = () => {
           </div>
         ))}
       </div>
-      <Button isSticky onClick={() => {}}>
-        저장하기
-      </Button>
+      {/* <Button isSticky onClick={handleProfileSave}> */}
+      <button onClick={handleProfileSave}>저장하기</button>
+      {/* </Button> */}
     </div>
   );
 };
