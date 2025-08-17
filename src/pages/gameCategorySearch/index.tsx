@@ -1,8 +1,14 @@
 import Button from "@/components/common/Button";
 import Chip from "@/components/common/Chip";
 import HeaderNavigation from "@/components/common/HeaderNavigation";
+import { useNavigate } from "react-router-dom";
 
 const gameCategorySearch = () => {
+  const navigate = useNavigate();
+
+  const handleShowExplainGameCategory = () => {
+    navigate("/gameCategorySearch/RepresentCategoryDescription");
+  };
   const gameCateGoryList = [
     {
       id: 0,
@@ -91,6 +97,12 @@ const gameCategorySearch = () => {
       isCheck: false,
     },
   ];
+
+  const handleSearchInit = () => {};
+
+  const handleSearchGame = () => {
+    navigate("/gameSearch/gameSearchResult");
+  };
   return (
     <>
       <div>
@@ -99,7 +111,9 @@ const gameCategorySearch = () => {
         {/* 1 */}
         {/* <FlexBox> */}
         <h1>좋아하는 게임</h1>
-        <span>설명보기</span>
+        <button onClick={handleShowExplainGameCategory}>
+          <span>설명보기</span>
+        </button>
         {/* </FlexBox> */}
 
         {gameCateGoryList.map((category) => (
@@ -142,12 +156,12 @@ const gameCategorySearch = () => {
       </div>
 
       {/* <div isSticky> */}
-      <Button size="lg" onClick={() => {}}>
-        초기화
-      </Button>
-      <Button size="lg" status="primary" onClick={() => {}}>
-        검색하기
-      </Button>
+      {/* <Button size="lg" onClick={handleSearchInit}> */}
+      <button onClick={handleSearchInit}>초기화</button>
+      {/* </Button> */}
+      {/* <Button size="lg" status="primary" onClick={() => {}}> */}
+      <button onClick={handleSearchGame}>검색하기</button>
+      {/* </Button> */}
       {/* </div> */}
     </>
   );

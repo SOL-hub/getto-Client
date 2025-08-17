@@ -5,10 +5,10 @@ import GameSearch from "../gameSearch";
 import GameSale from "../GameSale";
 import RepresentCategoryDescription from "../gameCategorySearch/RepresentCategoryDescription";
 import GameCategorySearch from "../gameCategorySearch";
-import GameSearchResult from "../gameSearch/gameSearchResult";
 import GameDetail from "../gameSearch/GameDetail";
 import MySalesGames from "../myGameActive/MySalesGames";
 import MyInterestGames from "../myGameActive/MyInterestGames";
+import GameSearchResult from "../gameSearch/GameSearchResult";
 
 export const AppRoutes = () => {
   return (
