@@ -3,6 +3,7 @@ import Login from "@/pages/auth/login/index";
 import SignUp from "../auth/SignUp";
 import ProfileEdit from "../myPage/ProfileEdit";
 import MyPage from "../myPage";
+import FindAccount from "../auth/login/findAccount";
 
 const AuthRoutes = () => {
   return (
@@ -11,12 +12,17 @@ const AuthRoutes = () => {
       <Route path="login">
         <Route index element={<Login />} />
       </Route>
+
+      <Route path="findAccount/*" element={<FindAccount />} />
+
       <Route path="signup" element={<SignUp />} />
 
       {/* <Route path="myPage"> */}
       <Route path="/mypage" element={<MyPage />} />
 
       <Route path="/mypage/profileEdit" element={<ProfileEdit />} />
+
+      <Route path="/" element={<Navigate to="/auth/login" replace />} />
 
       {/* <Route index element={<ProfileEdit />} /> */}
       {/* </Route> */}

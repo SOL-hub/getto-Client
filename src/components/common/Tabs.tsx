@@ -1,58 +1,71 @@
-// import Tag from "@/components/common/Tag";
-// import { TabContentProps } from "@/props/common/atoms/TabContent.props";
-// // import FlexBox from "@/styles/common/atoms/FlexBox.style";
+import React from "react";
+import styled, { css } from "styled-components";
 
-// const Tabs: React.FC<TabContentProps> = () => {
-//   const dataList = [
-//     {
-//       id: "0",
-//       title: "고전게임 체스",
-//       gameName: "체스",
-//       staus: "예약중",
-//       address: "서초구 양재동",
-//       createdAt: "16시간전",
-//     },
-//   ];
-//   return (
-//     <div>
-//       <div>
-//         {/* 1 */}
-//         {/* TODO: atom 폴더 이동*/}
-//         {/* <Badge staus={staus} />
-//         <GameImage /> */}
+type TabsProps = {
+  activeKey: boolean; // true = 첫 번째 탭, false = 두 번째 탭
+  onChange: (key: boolean) => void;
+  firstLabel: string;
+  secondLabel: string;
+  firstContent: React.ReactNode;
+  secondContent: React.ReactNode;
+};
 
-//         {/* TODO: atom 폴더 이동*/}
-//         {/* <FlexBox justifyContent="between"> */}
-//         <span>{title}</span>
-//         {/* <CloseButtonIcon /> */}
-//         {/* </FlexBox> */}
+const Tabs: React.FC<TabsProps> = ({
+  activeKey,
+  onChange,
+  firstLabel,
+  secondLabel,
+  firstContent,
+  secondContent,
+}) => {
+  return (
+    <>
+      <TabBar>
+        <TabButton
+          $active={activeKey}
+          type="button"
+          onClick={() => onChange(true)}
+        >
+          {firstLabel}
+        </TabButton>
+        <TabButton
+          $active={!activeKey}
+          type="button"
+          onClick={() => onChange(false)}
+        >
+          {secondLabel}
+        </TabButton>
+      </TabBar>
 
-//         {/* 2 */}
-//         <Tag label={gameName} />
+      <TabContent>{activeKey ? firstContent : secondContent}</TabContent>
+    </>
+  );
+};
 
-//         {/* 3 */}
-//         <FlexBox justifyContent="between">
-//           <span>{price}원</span>
+export default Tabs;
 
-//           {/* TODO: atom 폴더 이동*/}
-//           <div>
-//             <UserIcon />
-//             <span>{playerCount}</span>
-//           </div>
-//         </FlexBox>
-//       </div>
-//       <FlexBox justifyContent="space-between">
-//         <FlexBox gap="4">
-//           <LikeIcon />
-//           {likeCount}
-//         </FlexBox>
-//         <div>
-//           <span>{address}</span>
-//           <span>{createAt}</span>
-//         </div>
-//       </FlexBox>
-//     </div>
-//   );
-// };
+const TabBar = styled.div`
+  display: flex;
+  border-bottom: 1px solid #eee;
+`;
 
-// export default Tabs;
+const TabButton = styled.button<{ $active: boolean }>`
+  flex: 1;
+  padding: 12px 8px;
+  cursor: pointer;
+  background: ${({ $active }) => ($active ? "#fff" : "#f5f5f5")};
+  font-weight: ${({ $active }) => ($active ? 700 : 500)};
+  border-bottom: ${({ $active }) =>
+    $active ? "2px solid #FB4846" : "2px solid transparent"};
+  transition: background 0.2s, border-bottom 0.2s;
+
+  border: none;
+
+  &:focus {
+    outline: none;
+  }
+`;
+
+const TabContent = styled.div`
+  margin-top: 16px;
+`;
