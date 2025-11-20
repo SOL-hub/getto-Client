@@ -50,6 +50,7 @@
     "react-dom": "18",
     "react-i18next": "^15.7.3",
     "react-router-dom": "^7.6.2",
-    "styled-components": "^6.1.19"
+    "styled-components": "^6.1.19",
+    "zustand": "^5.0.8"
   }
 }

@@ -4,6 +4,7 @@ import SignUp from "../auth/SignUp";
 import ProfileEdit from "../myPage/ProfileEdit";
 import MyPage from "../myPage";
 import FindAccount from "../auth/login/findAccount";
+import { LocalLogin } from "../auth/login/localLogin";
 
 const AuthRoutes = () => {
   return (
@@ -21,6 +22,8 @@ const AuthRoutes = () => {
       <Route path="/mypage" element={<MyPage />} />
 
       <Route path="/mypage/profileEdit" element={<ProfileEdit />} />
+
+      <Route path="/login/localLogin" element={<LocalLogin />} />
 
       <Route path="/" element={<Navigate to="/auth/login" replace />} />
 

@@ -10,6 +10,10 @@ const Login = () => {
     navigate("signUp");
   };
 
+  const handleLocalLogin = () => {
+    navigate("/auth/login/localLogin");
+  };
+
   const handleFindId = () => {
     navigate("/auth/findAccount/findId");
   };
@@ -26,7 +30,7 @@ const Login = () => {
         <button onClick={handleLogin}>카카오톡으로 로그인</button>
         <button onClick={handleLogin}>네이버로 로그인</button>
         <button onClick={handleLogin}>구글로 로그인</button>
-        <button onClick={handleLogin}>일반 계정으로 로그인</button>
+        <button onClick={handleLocalLogin}>일반 계정으로 로그인</button>
         <img src="/images/login_bottom.png" alt="main logo image" />
       </FlexBox>
 
