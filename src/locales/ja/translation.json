@@ -1,0 +1,25 @@
+{
+  "common": {
+    "boardGetto": "ボードゲット",
+    "login": "ログイン",
+    "logout": "ログアウト",
+    "signup": "新規登録",
+    "email": "メールアドレス",
+    "password": "パスワード",
+    "confirmPassword": "パスワード確認",
+    "username": "ユーザー名",
+    "editProfile": "プロフィール編集",
+    "saveChanges": "変更を保存",
+    "cancel": "キャンセル",
+    "findAccount": "アカウントを探す",
+    "findId": "IDを探す",
+    "findPassword": "パスワードを探す",
+    "backToLogin": "ログイン画面に戻る"
+  },
+  "home": {
+    "boardGameMarket": "ボードゲーム中古取引プラットフォーム",
+    "search": "検索",
+    "gameSales": "ゲーム販売",
+    "myPage": "マイページ"
+  }
+}

@@ -1,19 +1,13 @@
 import { NavLink } from "react-router-dom";
 import styled from "styled-components";
 import { FlexBox } from "./FlexBox";
+import { useTranslation } from "react-i18next";
 
 type NavItem = {
   to: string;
   label: string;
   icon: string;
 };
-
-const NAV_ITEMS: NavItem[] = [
-  { to: "/gameSearch", label: "검색하기", icon: "/svgs/bottomBar/search.svg" },
-  { to: "/gameSale", label: "게임판매", icon: "/svgs/bottomBar/plus.svg" },
-  // { to: "/auth/myPage", label: "마이홈", icon: "/svgs/bottomBar/user.svg" },
-  { to: "/auth/login", label: "마이홈", icon: "/svgs/bottomBar/user.svg" },
-];
 
 const StyledBarContainer = styled(FlexBox)`
   position: fixed;
@@ -55,6 +49,26 @@ const Label = styled.span`
 `;
 
 const BottomBar = () => {
+  const { t } = useTranslation();
+
+  const NAV_ITEMS: NavItem[] = [
+    {
+      to: "/gameSearch",
+      label: t("home.search"),
+      icon: "/svgs/bottomBar/search.svg",
+    },
+    {
+      to: "/gameSale",
+      label: t("home.gameSales"),
+      icon: "/svgs/bottomBar/plus.svg",
+    },
+    {
+      to: "/auth/login",
+      label: t("home.myPage"),
+      icon: "/svgs/bottomBar/user.svg",
+    },
+  ];
+
   return (
     <StyledBarContainer justifyContent="space-around">
       {NAV_ITEMS.map((it) => (

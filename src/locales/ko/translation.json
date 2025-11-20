@@ -1,0 +1,25 @@
+{
+  "common": {
+    "boardGetto": "보드겟또",
+    "login": "로그인",
+    "logout": "로그아웃",
+    "signup": "회원가입",
+    "email": "이메일",
+    "password": "비밀번호",
+    "confirmPassword": "비밀번호 확인",
+    "username": "사용자 이름",
+    "editProfile": "프로필 수정",
+    "saveChanges": "변경사항 저장",
+    "cancel": "취소",
+    "findAccount": "계정 찾기",
+    "findId": "아이디 찾기",
+    "findPassword": "비밀번호 찾기",
+    "backToLogin": "로그인 화면으로 돌아가기"
+  },
+  "home": {
+    "boardGameMarket": "보드게임 중고거래 플랫폼",
+    "search": "검색하기",
+    "gameSales": "게임판매",
+    "myPage": "마이페이지"
+  }
+}
